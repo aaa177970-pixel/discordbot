@@ -1,0 +1,23 @@
+{
+  "roles": {
+    "default": {
+      "cooldown_seconds": 60,
+      "max_texturepacks": 3,
+      "max_side": 256
+    },
+    "extended": {
+      "cooldown_seconds": 20,
+      "max_texturepacks": 10,
+      "max_side": 512
+    },
+    "unlimited": {
+      "cooldown_seconds": 0,
+      "max_texturepacks": 100,
+      "max_side": 5096
+    }
+  },
+  "users": {
+    "1463583986231021684": "unlimited",
+    "934461674663067689": "nigger"
+  }
+}
